@@ -1,0 +1,101 @@
+body{
+    background-color: rgb(219, 219, 219);
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container{
+    display:flex;
+    justify-content: center;
+    padding-top:40px;
+}
+.todo-container{
+    width:500px;
+    background-color: rgb(235, 235, 235);
+    box-shadow:0px 0px 15px rgba(0, 0, 0, 0.4);
+    border-radius:8px;
+    padding-bottom: 30px;
+    min-height: 250px;
+}
+h2{
+    text-align: center;
+    margin-top: 50px;
+    font-size:2.3rem;
+}
+.todo-input-cont{
+    display:flex;
+    justify-content: center;
+    height: 40px;
+    gap:20px
+}
+.todo-input{
+    width:60%;
+    padding-left:9px;
+    font-size:1.3rem;
+    border-radius: 5px;
+    border: 2px solid rgb(174, 174, 174);
+    text-align: left;
+}
+.todo-button{
+    padding-left:20px;
+    padding-right:20px;
+    border-radius: 5px;
+    border: 2px solid rgb(174, 174, 174);
+    font-size:1rem;
+    transition: background-color 0.4s ease;
+    cursor:pointer;
+}
+.todo-button:hover{
+    background-color: rgb(167, 167, 167);
+}
+.todo-list{
+    display:flex;
+    flex-direction: row;
+    width:82%;
+    height:39px;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(193, 193, 193);
+    border-radius: 8px;
+    box-sizing:border-box;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top:10px;
+    position:relative;
+}
+.todo-list button{
+    padding:10px 16px;
+    border-radius: 5px;
+    border: none;
+    background-color: red;
+    color:white;
+    font-size: 1rem;
+    position:absolute;
+    left: 81%;
+    top:0px;
+    transition:background-color 1.3s ease;
+    cursor:pointer;
+}
+.todo-list p{
+    margin-left: 12px;
+}
+
+.delete-button:hover{
+    background-color: rgb(207, 2, 2);
+}
+.fade-out{
+    opacity:0;
+    transform:translateX(50px);
+
+    transition:
+        opacity 0.4s ease,
+        transform 0.4s ease;
+}
+
+@media (max-width:500px){
+    .todo-container{
+        width:350px;
+    }
+    .todo-list{
+        width:85%;
+        margin-left: 18px;
+    }
+}
